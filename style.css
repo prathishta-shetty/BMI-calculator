@@ -1,0 +1,79 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;  
+}
+
+html,body{
+    width: 100%;
+    height:100%;
+    background: #6aa87c;
+    font-family:"Arial";
+    align-content: center;
+    justify-items: center;
+    
+}
+
+
+
+#field{
+    width: 25%;
+    height: 35%;
+    background-color: beige;
+    border-radius: 10%;
+
+}
+
+#texts{
+    padding: 10%;
+}
+
+#calculate{
+    background-color: beige;
+    height: 6%;
+    width: 25%;
+    margin-top: 30px;
+}
+
+#heading{
+    font-size: 40px;
+    color: #476e52;
+}
+.row{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 15px;
+    margin-top: 30px;
+}
+
+.inputs{
+    width: 120px;
+    font-size: 20px;
+    color: #233528;
+}
+
+input{
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid gray;
+}
+
+#click{
+    height: 50px;
+    width: 180px;
+    border-radius: 25px;
+    border: 1px solid green;
+    background-color: #6aa87c;
+    color: white;
+    margin-left: 100px;
+    margin-top: 20px;
+}
+
+.bmi-value{
+    color: #476e52;
+}
+
+.resText{
+    font-size: 30px;
+}
